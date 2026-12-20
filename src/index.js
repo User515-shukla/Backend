@@ -12,7 +12,7 @@ connectDB()
         console.log(`Server is running on port ${process.env.PORT}`)
     })
 })
-.catch(err)=>{
+.catch((err)=>{
     console.error("Mongo db connection failed !!! ", err);
 })
 
